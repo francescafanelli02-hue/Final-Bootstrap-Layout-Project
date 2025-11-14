@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&family=Quicksand:wght@300;400;600&display=swap');
+
+:root {
+  --main-primary: #8C5C40;   
+  --main-dark: #2E1A12;      
+  --main-text: #333333;      
+}
+
+html, body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  line-height: 1.5;
+}
+
+p, .section-text {
+  font-family: 'Quicksand', sans-serif;
+}
+
+h1, h3, h4 {
+  font-family: 'Mulish', sans-serif;
+}
+
+#main-title {
+  font-size: 2.6rem;
+}
+
+#logo {
+  font-size: 1.4rem;
+}
+
+.main-nav .header-link {
+  font-size: 0.9rem;
+}
+
+#main {
+  padding: 20px;
+}
+
+.main-subtitle {
+  font-size: 1.05rem;
+}
+
+.section-text {
+  font-size: 1rem;
+  color: var(--main-text);
+}
+
+.column-button {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.footer-link {
+  font-size: 0.95rem;
+}
+
+.footer-area {
+  background-color: var(--main-dark);
+  color: #F5EDE3;
+}
+
+.footer-area .footer-link {
+  color: #F5EDE3;
+}
+
+.btn-primary {
+  background-color: var(--main-primary);
+  border-color: var(--main-primary);
+}
+
+@media (max-width: 992px) {
+  #main-title {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #logo {
+    text-align: center;
+    margin-bottom: 8px;
+  }
+}
